@@ -19,8 +19,9 @@ void rigStableDiffusion::setup() {
 	}
 	if (auto* engine = getEngine()) {
 		if (auto* settings = engine->getSettingsManager()) {
-			settings->registerPreferences("rigStableDiffusion.prefs", "rigStableDiffusion",
-										  &m_prefs);
+			settings->registerPreferences(
+				"rigStableDiffusion.prefs", "rigStableDiffusion", &m_prefs, [this]() { refresh(); },
+				"AI");
 			settings->clearDirty();
 		}
 	}
