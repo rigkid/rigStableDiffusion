@@ -1,0 +1,29 @@
+{
+  "name": "rigStableDiffusion",
+  "url": "https://github.com/rigkid/rigStableDiffusion.git",
+  "ref": "main",
+  "version": "0.1.0",
+  "author": "Rigkid",
+  "license": "MIT Rigkid Contributors",
+  "description": "Local image generation leaf: registers a stable-diffusion.cpp backend on rigGenImage. Pinned prebuilt sd-cli deployed next to the app, run out of process.",
+  "dependencies": [
+    {
+      "name": "rigGenImage",
+      "url": "https://github.com/rigkid/rigGenImage.git",
+      "ref": "main"
+    },
+    {
+      "name": "rigAcp",
+      "url": "https://github.com/rigkid/rigAcp.git",
+      "ref": "main"
+    },
+    {
+      "name": "rigAssetLib",
+      "url": "https://github.com/rigkid/rigAssetLib.git",
+      "ref": "main"
+    }
+  ],
+  "include_paths": [
+    "src"
+  ]
+}
