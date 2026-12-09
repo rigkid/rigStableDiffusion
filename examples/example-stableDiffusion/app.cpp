@@ -170,7 +170,7 @@ void StableDiffusionApp::setup() {
 }
 
 void StableDiffusionApp::startWindowedPreview() {
-	if (auto* mui = rigkit::authorMui(*m_engine)) {
+	if (auto* mui = rigkit::rigImGui::mui(m_engine)) {
 		if (auto* wm = mui->getWindowManager()) {
 			m_preview = wm->createWindow<SdPreviewPanel>().get();
 			wm->showWindow("Stable Diffusion");
