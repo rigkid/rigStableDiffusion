@@ -27,5 +27,5 @@ void SdPreviewPanel::renderContents() {
 		h *= avail / w;
 		w = avail;
 	}
-	ImGui::Image(reinterpret_cast<ImTextureID>(static_cast<uintptr_t>(m_tex.tex)), ImVec2(w, h));
+	ImGui::Image(static_cast<ImTextureID>(static_cast<uintptr_t>(m_tex.tex)), ImVec2(w, h));
 }
